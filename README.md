@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Salonee 👋
+### Aspiring Data Analyst
 
-<!--
-**salonee2906/salonee2906** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I enjoy turning raw data into clear answers for business questions.
 
-Here are some ideas to get you started:
+## 🛠️ Skills I'm building
+Excel | SQL | Power BI | Python (pandas)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Current Project
+**Software Cost Optimization Dashboard** (in progress)
+Analysing sample licence data to find unused software and possible savings.
+
+## 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/salonee-gawande-203142309
+- Email: gavandesalonee29@gmail.com
